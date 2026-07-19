@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram name="Use Case Overview" id="uc-overview-teamc">
+    <mxGraphModel dx="1172" dy="650" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=center;fontStyle=1;fontSize=13;fillColor=none;strokeColor=#666666;dashed=0;" value="ระบบขอใช้ห้องเร่งด่วน (Override System)" vertex="1">
+          <mxGeometry height="430" width="430" x="210" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc01" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="UC-01&#xa;ยื่นคำขอ Override แบบเร่งด่วน&#xa;(Fast-track Routing)" vertex="1">
+          <mxGeometry height="80" width="310" x="270" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="uc02" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="UC-02&#xa;ตรวจสอบเอกสารหน้างานและยืนยันหลักฐาน" vertex="1">
+          <mxGeometry height="80" width="310" x="270" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="uc03" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;" value="UC-03&#xa;ค้นหาห้องสำรองและแจ้งเตือนผู้เกี่ยวข้องหลังอนุมัติ" vertex="1">
+          <mxGeometry height="80" width="310" x="270" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_prof" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="อาจารย์ผู้ขอใช้ห้องด่วน" vertex="1">
+          <mxGeometry height="60" width="30" x="45" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_staff" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="เจ้าหน้าที่ห้อง" vertex="1">
+          <mxGeometry height="60" width="30" x="45" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_head" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="หัวหน้าภาควิชา&#xa;(ผู้อนุมัติ)" vertex="1">
+          <mxGeometry height="60" width="30" x="745" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_student" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="นักศึกษาผู้จองเดิม" vertex="1">
+          <mxGeometry height="60" width="30" x="745" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_system" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="ระบบ (System)" vertex="1">
+          <mxGeometry height="60" width="30" x="410" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="actor_prof" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="actor_prof" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="actor_staff" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="actor_staff" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="actor_staff" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="actor_head" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="actor_student" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="actor_system" style="endArrow=none;html=1;fontSize=11;strokeColor=#000000;" target="uc03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
